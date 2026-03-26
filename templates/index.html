@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+
+{% block title %}Home | Kane IceCream{% endblock title %}
+
+{% block body %}
+<div class="container my-2">
+    <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://images.pexels.com/photos/1352271/pexels-photo-1352271.jpeg?auto=compress&cs=tinysrgb&w=2560&h=1440&fit=crop&q=80" class="d-block w-100" alt="Ice Cream Cone">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Delicious Ice Cream</h5>
+        <p>Fresh and creamy ice cream cones</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://images.pexels.com/photos/1362534/pexels-photo-1362534.jpeg?auto=compress&cs=tinysrgb&w=2560&h=1440&fit=crop&q=80" class="d-block w-100" alt="Sprinkled Ice Cream">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Sprinkled Goodness</h5>
+        <p>Topped with colorful sprinkles</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg?auto=compress&cs=tinysrgb&w=2560&h=1440&fit=crop&q=80" class="d-block w-100" alt="Frozen Yogurt">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Frozen Yogurt</h5>
+        <p>Healthy and delicious frozen yogurt</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+
+
+<div class="container py-5">
+    <!-- Welcome Section -->
+    <div class="row align-items-center mb-5">
+        <div class="col-lg-6">
+            <h1 class="display-4 fw-bold text-primary mb-4">Welcome to Kane IceCream</h1>
+            <p class="lead mb-4">Experience the finest ice cream and frozen yogurt made with premium ingredients. From classic flavors to innovative creations, we have something for everyone!</p>
+            <a href="#menu" class="btn btn-primary btn-lg me-3">View Our Menu</a>
+            <a href="/about" class="btn btn-outline-primary btn-lg">Learn More</a>
+        </div>
+        <div class="col-lg-6">
+            <img src="https://images.pexels.com/photos/1352271/pexels-photo-1352271.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" class="img-fluid rounded shadow" alt="Delicious Ice Cream">
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="row text-center mb-5" id="menu">
+        <div class="col-12">
+            <h2 class="display-5 fw-bold mb-5">Our Specialties</h2>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="https://images.pexels.com/photos/1362534/pexels-photo-1362534.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" class="card-img-top" alt="Ice Cream">
+                <div class="card-body">
+                    <h5 class="card-title">Premium Ice Cream</h5>
+                    <p class="card-text">Rich, creamy ice cream in various flavors made with the finest ingredients.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" class="card-img-top" alt="Frozen Yogurt">
+                <div class="card-body">
+                    <h5 class="card-title">Frozen Yogurt</h5>
+                    <p class="card-text">Healthy and delicious frozen yogurt - a lighter alternative to traditional ice cream.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="https://images.pexels.com/photos/1352270/pexels-photo-1352270.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" class="card-img-top" alt="Custom Creations">
+                <div class="card-body">
+                    <h5 class="card-title">Custom Creations</h5>
+                    <p class="card-text">Create your perfect dessert with our wide variety of toppings and mix-ins.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="text-center bg-light p-5 rounded">
+        <h3 class="mb-3">Visit Us Today!</h3>
+        <p class="mb-4">Come experience the best ice cream in town. We're located in the heart of the city.</p>
+        <a href="/contact" class="btn btn-primary btn-lg">Find Us</a>
+    </div>
+</div>
+{% endblock body %}
